@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Media Compressor</string>
+    <string name="pick_gallery">Gallery</string>
+    <string name="pick_files">Browse files</string>
+    <string name="video_settings">Video settings</string>
+    <string name="use_hevc">Use H.265 / HEVC (smaller files)</string>
+    <string name="hevc_unavailable">H.265 not supported on this device – using H.264</string>
+    <string name="image_note">Images → WebP, quality 90, transparency and EXIF kept.</string>
+    <string name="empty">Pick images and videos (multi-select), or share them here from your Gallery.</string>
+    <string name="clear">Clear</string>
+    <string name="cancel">Cancel</string>
+    <string name="compress_n">Compress %1$d</string>
+    <string name="summary_hint">Originals are kept. Results go to Pictures/%1$s and Movies/%1$s.</string>
+    <string name="summary_done">%1$d saved · %2$s → %3$s (−%4$d%%) · in Pictures/%5$s and Movies/%5$s</string>
+</resources>
