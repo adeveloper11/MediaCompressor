@@ -9,7 +9,6 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - uses: android-actions/setup-android@v5
       - uses: gradle/actions/setup-gradle@v5
       - run: chmod +x gradlew && ./gradlew --no-daemon assembleRelease
       - run: cp app/build/outputs/apk/release/app-release.apk MediaCompressor.apk
